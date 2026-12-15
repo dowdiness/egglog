@@ -92,7 +92,7 @@ fn UnionFind::size(self : UnionFind) -> Int32 {
 pub extend Id with Eq::{not_equal, equal}
 
 ///|
-pub extend Id with Compare::{op_lt, op_le, op_ge, compare, op_gt}
+pub extend Id with Compare::{lt, le, ge, compare, gt}
 
 ///|
 pub extend Id with Hash::{hash, hash_combine}
