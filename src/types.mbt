@@ -35,7 +35,7 @@ pub extend Value with Eq::{not_equal, equal}
 pub extend Value with Hash::{hash, hash_combine}
 
 ///|
-pub extend Value with Compare::{op_lt, op_le, op_ge, compare, op_gt}
+pub extend Value with Compare::{lt, le, ge, compare, gt}
 
 ///|
 pub extend Value with @moonbitlang/core/debug.Debug::{to_repr}
