@@ -1,4 +1,4 @@
-// Generated using `moon info`, DON'T EDIT IT
+// Generated file, DON'T EDIT IT
 package "dowdiness/egglog/src"
 
 import {
@@ -26,9 +26,7 @@ pub(all) enum Atom {
 }
 pub fn Atom::to_repr(Self) -> @debug.Repr
 
-pub struct Database {
-  // private fields
-}
+type Database
 #alias(new, deprecated)
 pub fn Database::Database() -> Self
 pub fn Database::call(Self, String, Array[Value]) -> Value
@@ -67,13 +65,13 @@ pub impl Show for ExtractedExpr
 pub(all) struct Id(Int32)
 pub fn Id::compare(Self, Self) -> Int32
 pub fn Id::equal(Self, Self) -> Bool
+pub fn Id::ge(Self, Self) -> Bool
+pub fn Id::gt(Self, Self) -> Bool
 pub fn Id::hash(Self) -> Int32
 pub fn Id::hash_combine(Self, Hasher) -> Unit
+pub fn Id::le(Self, Self) -> Bool
+pub fn Id::lt(Self, Self) -> Bool
 pub fn Id::not_equal(Self, Self) -> Bool
-pub fn Id::op_ge(Self, Self) -> Bool
-pub fn Id::op_gt(Self, Self) -> Bool
-pub fn Id::op_le(Self, Self) -> Bool
-pub fn Id::op_lt(Self, Self) -> Bool
 pub fn Id::output(Self, &Logger) -> Unit
 pub fn Id::to_repr(Self) -> @debug.Repr
 pub fn Id::to_string(Self) -> String
@@ -137,13 +135,13 @@ pub(all) enum Value {
 }
 pub fn Value::compare(Self, Self) -> Int32
 pub fn Value::equal(Self, Self) -> Bool
+pub fn Value::ge(Self, Self) -> Bool
+pub fn Value::gt(Self, Self) -> Bool
 pub fn Value::hash(Self) -> Int32
 pub fn Value::hash_combine(Self, Hasher) -> Unit
+pub fn Value::le(Self, Self) -> Bool
+pub fn Value::lt(Self, Self) -> Bool
 pub fn Value::not_equal(Self, Self) -> Bool
-pub fn Value::op_ge(Self, Self) -> Bool
-pub fn Value::op_gt(Self, Self) -> Bool
-pub fn Value::op_le(Self, Self) -> Bool
-pub fn Value::op_lt(Self, Self) -> Bool
 pub fn Value::output(Self, &Logger) -> Unit
 pub fn Value::to_repr(Self) -> @debug.Repr
 pub fn Value::to_string(Self) -> String
