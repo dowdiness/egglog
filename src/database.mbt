@@ -12,12 +12,12 @@
 ///
 /// `registered_rules` tracks which rule variants have been registered
 /// with the current `rt` to prevent duplicates within a Saturate scope.
-pub struct Database {
-  priv mut rt : @incr.Runtime
-  priv uf : UnionFind
-  priv tables : Map[String, FunctionTable]
-  priv pending : Array[(Id, Id)]
-  priv registered_rules : Map[String, Unit]
+struct Database {
+  mut rt : @incr.Runtime
+  uf : UnionFind
+  tables : Map[String, FunctionTable]
+  pending : Array[(Id, Id)]
+  registered_rules : Map[String, Unit]
 }
 
 ///|
